@@ -1,8 +1,10 @@
 #!/usr/bin/python3
+
+
 def remove_char_at(s, n):
-    l = ""
+    new_string = ""
     for i in range(len(s)):
         if i == n:
             continue
-        l += s[i]
-    return l
+        new_string += s[i]
+    return new_string
