@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 def uppercase(x):
     s = ""
     for i in x:
